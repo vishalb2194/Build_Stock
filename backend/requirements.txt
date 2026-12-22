@@ -1,0 +1,1 @@
+fastapi==0.115.6\nuvicorn[standard]==0.34.0\nsqlalchemy==2.0.36\npydantic==2.10.4\npython-jose[cryptography]==3.3.0\npasslib[bcrypt]==1.7.4\npytest==8.3.4\nhttpx==0.28.1\n

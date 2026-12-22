@@ -1,0 +1,1 @@
+__pycache__/\n*.py[cod]\n.pytest_cache/\n.venv/\n.env\nnode_modules/\ndist/\n.expo/\n*.db\n
